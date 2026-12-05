@@ -19,7 +19,7 @@ jobs:
         run: npm run build
       - name: Run JS tests (shared vectors)
         working-directory: packages/js
-        run: node --test "../../test/js/*.test.js"
+        run: node --test ../../test/js/*.test.js
 
   php:
     name: PHP
