@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بيانات تجريبية عربية — Roeia Fake Arabic Data</title>
+<meta name="description" content="مكتبة مفتوحة المصدر من شركة رؤية تصنع لك بيانات تجارة عربية تجريبية تبدو حقيقية: منتجات وعملاء وطلبات وعناوين وتقييمات سعودية ومصرية، وتقدر تنزّلها JSON أو CSV أو SQL.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="بيانات تجريبية عربية — الصفحة الرئيسية">
+      <img src="logo.svg" alt="شعار شركة رؤية" class="brand-logo" width="120" height="53">
+      <span class="brand-text">
+        <strong>بيانات تجريبية عربية</strong>
+        <small dir="ltr">Roeia Fake Arabic Data</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="أقسام الصفحة">
+      <a href="#play">جرّب بنفسك</a>
+      <a href="#ids">الأرقام الصحيحة</a>
+      <a href="#store">في التصميم</a>
+      <a href="#install">التثبيت</a>
+    </nav>
+    <a class="btn btn-github" href="https://github.com/roieaapps-collab/roeia-fake-arabic" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      <span>GitHub</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">مكتبة مفتوحة المصدر من شركة رؤية</p>
+        <h1>بيانات عربية تبدو حقيقية لاختباراتك وتصاميمك، تجهز في سطر واحد</h1>
+        <p class="hero-sub">منتجات وعملاء وطلبات وعناوين وتقييمات سعودية ومصرية بأسماء وأسعار تشبه الحقيقية تماماً. وتقدر تثبّت النتيجة: اختر رقماً للبداية، وكلما كررت نفس الرقم حصلت على نفس البيانات بالضبط، في كل لغة.</p>
+        <ul class="lang-pills" aria-label="مميزات المكتبة">
+          <li>نفس الرقم = نفس النتيجة</li>
+          <li>سعودي ومصري</li>
+          <li dir="ltr">JSON · CSV · SQL</li>
+          <li dir="ltr">Node · PHP · Python</li>
+        </ul>
+        <div class="install-chip">
+          <code dir="ltr">npm install roeia-fake-arabic</code>
+          <button type="button" class="copy-btn" data-copy="npm install roeia-fake-arabic" aria-label="نسخ أمر التثبيت">نسخ</button>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" aria-label="عينة حية من البيانات المولدة">
+        <p class="hero-card-title">عينة حية — رقم البداية <bdi class="ltr-num" dir="ltr">42</bdi></p>
+        <div id="hero-sample" class="hero-sample" aria-live="polite"></div>
+        <p class="hero-card-note">جرّب الرقم نفسه في قسم التجربة بالأسفل، وستحصل على النتائج نفسها بالضبط.</p>
+        <a class="btn btn-primary" href="#play">جرّب بنفسك</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Playground ===== -->
+  <section class="section" id="play">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>جرّب بنفسك</h2>
+        <p>اختر الدولة ونوع البيانات والعدد، وغيّر رقم البداية متى أردت تشكيلة جديدة — الجدول وملف التنزيل يتحدثان فوراً.</p>
+      </div>
+      <div class="tool-card reveal">
+        <div class="controls-grid">
+          <div>
+            <span class="field-label" id="locale-label">الدولة</span>
+            <div class="pill-tabs pill-tabs-sm" role="group" aria-labelledby="locale-label" id="locale-toggle">
+              <button type="button" class="pill-tab is-active" data-locale="ar-SA" aria-pressed="true">سعودي</button>
+              <button type="button" class="pill-tab" data-locale="ar-EG" aria-pressed="false">مصري</button>
+            </div>
+          </div>
+          <div>
+            <label class="field-label" for="seed-input">رقم البداية</label>
+            <div class="seed-row">
+              <input id="seed-input" class="text-input ltr-input" type="number" dir="ltr" inputmode="numeric" value="42" min="0" step="1">
+              <button type="button" class="chip-btn" id="seed-random">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.2" cy="8.2" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.8" cy="15.8" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.8" cy="8.2" r="1.3" fill="currentColor" stroke="none"/><circle cx="8.2" cy="15.8" r="1.3" fill="currentColor" stroke="none"/></svg>
+                رقم جديد
+              </button>
+            </div>
+            <p class="field-help">رقم تختاره أنت: كرّر الرقم نفسه فتحصل على البيانات نفسها بالضبط، وغيّره لتحصل على تشكيلة مختلفة. في الكود اسمه <span dir="ltr">seed</span>.</p>
+          </div>
+          <div>
+            <label class="field-label" for="count-select">العدد</label>
+            <select id="count-select" class="text-input">
+              <option value="5">5</option>
+              <option value="10" selected>10</option>
+              <option value="25">25</option>
+              <option value="50">50</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="pill-tabs" role="tablist" aria-label="نوع البيانات" id="kind-tabs">
+          <button type="button" role="tab" class="pill-tab is-active" data-kind="products" aria-selected="true">منتجات</button>
+          <button type="button" role="tab" class="pill-tab" data-kind="persons" aria-selected="false">عملاء</button>
+          <button type="button" role="tab" class="pill-tab" data-kind="orders" aria-selected="false">طلبات</button>
+          <button type="button" role="tab" class="pill-tab" data-kind="addresses" aria-selected="false">عناوين</button>
+          <button type="button" role="tab" class="pill-tab" data-kind="reviews" aria-selected="false">تقييمات</button>
+          <button type="button" role="tab" class="pill-tab" data-kind="companies" aria-selected="false">شركات</button>
+          <button type="button" role="tab" class="pill-tab" data-kind="stores" aria-selected="false">متاجر</button>
+        </div>
+
+        <div class="output-head">
+          <p class="output-meta" id="output-meta" aria-live="polite"></p>
+          <p class="determinism-note">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6.5c-1.8-2-4.6-3.2-7.6-3.2C7.3 3.3 3.5 7.2 3.5 12S7.3 20.7 12.4 20.7c2.4 0 4.7-.9 6.4-2.4"/><path d="m8.2 12.4 2.6 2.7 5-5.6"/></svg>
+            نفس الرقم ونفس الدولة = نفس البيانات دائماً، هنا في المتصفح وفي كل لغة برمجة.
+          </p>
+        </div>
+
+        <div class="table-wrap" id="table-wrap" tabindex="0" role="region" aria-label="جدول البيانات المولدة">
+          <table class="data-table" id="data-table"></table>
+        </div>
+
+        <div class="export-head">
+          <div class="pill-tabs pill-tabs-sm" role="tablist" aria-label="صيغة التصدير" id="export-tabs">
+            <button type="button" role="tab" class="pill-tab is-active" data-export="json" aria-selected="true" dir="ltr">JSON</button>
+            <button type="button" role="tab" class="pill-tab" data-export="csv" aria-selected="false" dir="ltr">CSV</button>
+            <button type="button" role="tab" class="pill-tab" data-export="sql" aria-selected="false" dir="ltr">SQL</button>
+          </div>
+          <div class="export-actions">
+            <button type="button" class="copy-btn copy-btn-light" id="export-copy">نسخ</button>
+            <button type="button" class="btn btn-primary btn-sm" id="export-download">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m6.5 11 5.5 5.5L17.5 11"/><path d="M4.5 20h15"/></svg>
+              تنزيل الملف
+            </button>
+          </div>
+        </div>
+        <pre class="export-pre" id="export-pre" dir="ltr" tabindex="0" aria-label="معاينة نص التصدير"></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Identifiers ===== -->
+  <section class="section section-alt" id="ids">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>أرقام بصيغة صحيحة تنجح في الفحص</h2>
+        <p>أرقام جوال وآيبان وأرقام ضريبية وهويات مصنوعة بحيث تنجح في فحوصات التحقق الحقيقية — لتجرب بها نماذج التسجيل والدفع في مشروعك وتتأكد أنها تعمل. تتغير مع الدولة التي اخترتها بالأعلى.</p>
+      </div>
+      <div class="id-grid" id="id-grid"></div>
+      <div class="id-actions reveal">
+        <button type="button" class="btn btn-primary" id="id-regenerate">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M21 3.5v5h-5"/></svg>
+          أرقام جديدة
+        </button>
+        <p class="fine-print">كلها أرقام تجريبية مصنوعة بالحساب — لا تخص أي شخص أو حساب حقيقي.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Use in design ===== -->
+  <section class="section" id="store">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>كما تظهر في تصميمك</h2>
+        <p>واجهة متجر صغيرة ممتلئة بمنتجات مصنوعة الآن — أسماء وأسعار وتقييمات ومخزون. اضغط «منتجات أخرى» لترى تشكيلة مختلفة.</p>
+      </div>
+      <div class="store-mock reveal">
+        <div class="store-head">
+          <div class="store-brand">
+            <span class="store-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5 5.2 4h13.6L20 7.5"/><path d="M4 7.5a2.8 2.8 0 0 0 5.6 0 2.8 2.8 0 0 0 4.8 0 2.8 2.8 0 0 0 5.6 0"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M9.5 20v-5h5v5"/></svg>
+            </span>
+            <div>
+              <p class="store-name" id="store-name"></p>
+              <p class="store-meta" id="store-meta"></p>
+            </div>
+          </div>
+          <button type="button" class="chip-btn" id="store-reshuffle">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h4.5l8 12H20"/><path d="m17 4.5 3 1.5-3 1.5"/><path d="M4 18h4.5l2.2-3.3M13.3 9.3 16.5 6H20"/><path d="m17 16.5 3 1.5-3 1.5"/></svg>
+            منتجات أخرى
+          </button>
+        </div>
+        <div class="store-grid" id="store-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="section section-alt" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>لماذا هذه المكتبة؟</h2>
+        <p>صُممت للمشاريع العربية تحديداً، لا ترجمة لمكتبة أجنبية.</p>
+      </div>
+      <div class="bento">
+        <div class="bento-card bento-wide reveal">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M52 32a20 20 0 1 1-6-14.5"/><path d="M53 9v11H42" stroke="#B4003A"/><path d="m24 33 6 6 11-12" stroke="#B4003A"/></svg>
+          </span>
+          <h3>نفس الرقم، نفس النتيجة دائماً</h3>
+          <p>اختر رقماً للبداية، وكلما كررته حصلت على البيانات نفسها بالضبط في JavaScript وPHP وPython. هكذا تبقى اختباراتك ثابتة، وتقدر تعيد أي حالة برقم واحد بدل أن تتغير النتائج كل تشغيل.</p>
+        </div>
+        <div class="bento-card reveal">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 56s18-15.5 18-30a18 18 0 1 0-36 0c0 14.5 18 30 18 30Z"/><circle cx="32" cy="26" r="6.5" stroke="#B4003A"/></svg>
+          </span>
+          <h3>سعودي ومصري حقيقي</h3>
+          <p>أسماء ومدن وأحياء من البلدين، منتجات عربية بأسعار الريال والجنيه، ووسائل دفع محلية مثل مدى وفودافون كاش.</p>
+        </div>
+        <div class="bento-card reveal">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16.5c-.2-1.8 1.1-3.1 2.9-3.2 12.7-.5 25.4-.5 38.1.1 1.8.1 3 1.5 3 3.3.3 11.7.3 23.3-.2 35-.1 1.8-1.4 3-3.2 3.1-12.6.4-25.2.4-37.8-.2-1.8-.1-3-1.5-3-3.3-.3-11.6-.3-23.2.2-34.8Z"/><path d="M10.5 25.5c14.3.5 28.7.5 43-.1"/><path d="M17 42.5c4.5.2 9 .2 13.5 0" stroke="#B4003A"/></svg>
+          </span>
+          <h3>أرقام تنجح في فحوصات التحقق</h3>
+          <p>آيبان وهوية سعودية ورقم قومي مصري مصنوعة بأرقام تحقق صحيحة، فتمر في نماذج التسجيل والدفع كما لو كانت حقيقية.</p>
+        </div>
+        <div class="bento-card reveal">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 10v26"/><path d="m21 27 11 11 11-11" stroke="#B4003A"/><path d="M12 48.5c-.2-1.7 1-3 2.8-3.1 11.5-.4 22.9-.4 34.4.1 1.8.1 3 1.5 2.9 3.2-.2 2-.2 4 0 6 .1 1.7-1.2 3-2.9 3.1-11.5.4-23 .4-34.4-.1-1.8-.1-3-1.5-3-3.2-.2-2-.2-4 .2-6Z"/></svg>
+          </span>
+          <h3>تنزيل جاهز</h3>
+          <p>حوّل أي مجموعة بيانات إلى ملف JSON أو CSV أو أوامر SQL جاهزة للإدخال في قاعدة بياناتك، دون أن تقلق على الفواصل وعلامات الاقتباس في النصوص العربية.</p>
+        </div>
+        <div class="bento-card reveal">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m22 20-10 12 10 12M42 20l10 12-10 12" stroke="#B4003A"/><path d="m36 14-8 36"/></svg>
+          </span>
+          <h3>ثلاث لغات، نتائج واحدة</h3>
+          <p>نفس الرقم يعطي النتيجة نفسها في اللغات الثلاث، واختبارات مشتركة تتأكد من ذلك عند كل تعديل — تنتقل بين الواجهة والخادم دون مفاجآت.</p>
+        </div>
+        <div class="bento-card bento-full reveal">
+          <span class="bento-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 26.5 32 10l18 16.5"/><path d="M20 22.5V52h24V22.5"/><path d="M27.5 52v-11h9v11" stroke="#B4003A"/></svg>
+          </span>
+          <h3>خفيفة وتعمل وحدها</h3>
+          <p>تعمل في المتصفح وNode وPHP وPython دون الحاجة لأي مكتبات خارجية، وتصنع آلاف الصفوف في أجزاء من الثانية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Install & code ===== -->
+  <section class="section section-dark" id="install">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>التثبيت والاستخدام</h2>
+        <p>ثبّت الحزمة بأداة لغتك وابدأ مباشرة. في الأمثلة اخترنا الرقم 42، وأول منتج يخرج به هو «كرسي مكتب مريح» في اللغات الثلاث.</p>
+      </div>
+      <div class="code-card reveal">
+        <div class="pill-tabs pill-tabs-dark" role="tablist" aria-label="مدير الحزم" id="install-tabs">
+          <button type="button" role="tab" class="pill-tab is-active" data-install="npm" aria-selected="true" dir="ltr">npm</button>
+          <button type="button" role="tab" class="pill-tab" data-install="composer" aria-selected="false" dir="ltr">Composer</button>
+          <button type="button" role="tab" class="pill-tab" data-install="pip" aria-selected="false" dir="ltr">pip</button>
+        </div>
+        <div class="install-panels">
+          <div class="install-panel is-active" data-install-panel="npm" role="tabpanel">
+            <div class="install-line">
+              <code dir="ltr" id="install-npm">npm install roeia-fake-arabic</code>
+              <button type="button" class="copy-btn" data-copy-target="install-npm">نسخ</button>
+            </div>
+            <div class="code-panel">
+              <button type="button" class="copy-btn copy-btn-code" data-copy-target="code-js">نسخ الكود</button>
+              <pre dir="ltr"><code id="code-js">import { createGenerator, toCSV } from 'roeia-fake-arabic';
+
+const gen = createGenerator({ seed: 42, locale: 'ar-SA' });
+
+gen.product().name;        // «كرسي مكتب مريح» — دائماً مع الرقم 42
+gen.person().fullName;     // اسم عميل سعودي كامل
+gen.iban();                // آيبان سعودي بصيغة صحيحة
+
+const products = gen.generate('products', 100);
+const csv = toCSV(products);   // جاهز للتنزيل أو الإدخال في قاعدة البيانات</code></pre>
+            </div>
+          </div>
+          <div class="install-panel" data-install-panel="composer" role="tabpanel" hidden>
+            <div class="install-line">
+              <code dir="ltr" id="install-composer">composer require roeia/fake-arabic</code>
+              <button type="button" class="copy-btn" data-copy-target="install-composer">نسخ</button>
+            </div>
+            <div class="code-panel">
+              <button type="button" class="copy-btn copy-btn-code" data-copy-target="code-php">نسخ الكود</button>
+              <pre dir="ltr"><code id="code-php">&lt;?php
+use Roeia\FakeArabic\Generator;
+use Roeia\FakeArabic\Exporters;
+
+$gen = new Generator(seed: 42, locale: 'ar-SA');
+
+$gen-&gt;product()['name'];   // «كرسي مكتب مريح» — نفس نتيجة JavaScript
+$gen-&gt;person()['fullName'];
+$gen-&gt;iban();              // آيبان بصيغة صحيحة
+
+$products = $gen-&gt;generate('products', 100);
+$sql = Exporters::toSQL('products', $products);</code></pre>
+            </div>
+          </div>
+          <div class="install-panel" data-install-panel="pip" role="tabpanel" hidden>
+            <div class="install-line">
+              <code dir="ltr" id="install-pip">pip install roeia-fake-arabic</code>
+              <button type="button" class="copy-btn" data-copy-target="install-pip">نسخ</button>
+            </div>
+            <div class="code-panel">
+              <button type="button" class="copy-btn copy-btn-code" data-copy-target="code-python">نسخ الكود</button>
+              <pre dir="ltr"><code id="code-python">from roeia_fake_arabic import create_generator, to_csv
+
+gen = create_generator(seed=42, locale="ar-SA")
+
+gen.product()["name"]     # «كرسي مكتب مريح» — نفس نتيجة JavaScript
+gen.person()["fullName"]
+gen.iban()                # آيبان بصيغة صحيحة
+
+products = gen.generate("products", 100)
+csv_text = to_csv(products)</code></pre>
+            </div>
+          </div>
+        </div>
+        <div class="open-source-strip open-source-strip-dark">
+          <img src="logo.svg" alt="شعار شركة رؤية" class="strip-logo" width="110" height="49">
+          <p>مكتبة مفتوحة المصدر برخصة <span dir="ltr">MIT</span> — استخدمها بحرية في مشاريعك التجارية والشخصية، وساهم في تطويرها على <a href="https://github.com/roieaapps-collab/roeia-fake-arabic" target="_blank" rel="noopener">GitHub</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>أسئلة شائعة</h2>
+        <p>أهم ما يحتاج المطور معرفته قبل الاعتماد عليها.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>هل هذه بيانات أشخاص حقيقيين؟</summary>
+          <p>لا. كل الأسماء والأرقام والعناوين مصنوعة بالحساب من قوائم أسماء ومدن عامة، ولا تخص أي شخص أو حساب حقيقي. والبريد الإلكتروني يستخدم دائماً نطاق <span dir="ltr">example.com</span> المخصص للتجربة.</p>
+        </details>
+        <details class="faq-item">
+          <summary>ما المقصود بـ«رقم البداية»؟</summary>
+          <p>هو رقم تختاره أنت قبل صنع البيانات (في الكود اسمه <span dir="ltr">seed</span>). فائدته أنك كلما كررت الرقم نفسه مع الدولة نفسها حصلت على البيانات نفسها بالضبط، في كل مرة وفي كل لغة. هكذا تبقى اختباراتك ثابتة، وتقدر تعيد أي حالة برقم واحد. وغيّر الرقم متى أردت تشكيلة مختلفة تماماً.</p>
+        </details>
+        <details class="faq-item">
+          <summary>هل الأرقام صحيحة الصيغة أم مجرد أرقام عشوائية؟</summary>
+          <p>صحيحة الصيغة: الآيبان والهوية السعودية مصنوعان بأرقام تحقق سليمة، والرقم الضريبي السعودي 15 رقماً يبدأ وينتهي بـ 3، والرقم القومي المصري يحمل تاريخ ميلاد وكود محافظة حقيقيين. لكنها تبقى أرقاماً تجريبية لا تصلح لأي استخدام رسمي.</p>
+        </details>
+        <details class="faq-item">
+          <summary>هل أحصل على نفس النتائج في JavaScript وPHP وPython؟</summary>
+          <p>نعم. اللغات الثلاث تعمل بالطريقة نفسها خطوة بخطوة، واختبارات مشتركة تتأكد أن النتائج متطابقة فيها جميعاً. مثال: الرقم 42 مع السعودية يعطي أول منتج «كرسي مكتب مريح» في اللغات الثلاث.</p>
+        </details>
+        <details class="faq-item">
+          <summary>كيف أدخل البيانات في قاعدة بياناتي؟</summary>
+          <p>استخدم دوال التنزيل: <span dir="ltr">toJSON</span> للملفات والواجهات، و<span dir="ltr">toCSV</span> لجداول البيانات، و<span dir="ltr">toSQL</span> لصنع أوامر <span dir="ltr">INSERT</span> جاهزة تتعامل بأمان مع الفواصل وعلامات الاقتباس في النصوص العربية. جرّبها في قسم التجربة بالأعلى وانسخ الناتج أو نزّله.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="logo.svg" alt="شعار شركة رؤية" class="footer-logo" width="120" height="53">
+    <p class="footer-credit">من <a href="https://roeia.com" target="_blank" rel="noopener">شركة رؤية</a> — نصمم ونبرمج التطبيقات والمتاجر والمواقع.</p>
+    <div class="footer-links">
+      <a href="https://github.com/roieaapps-collab/roeia-fake-arabic" target="_blank" rel="noopener">المشروع على GitHub</a>
+      <a href="https://roeia.com" target="_blank" rel="noopener">roeia.com</a>
+      <span>رخصة MIT</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+{
+  "_comment": "Seeded parity vectors. Each section uses a FRESH generator(seed, locale).",
+  "seed42SA": {
+    "persons": [
+      {
+        "firstName": "دانة",
+        "lastName": "الثبيتي",
+        "fullName": "دانة الثبيتي",
+        "gender": "female",
+        "email": "dana.althubaiti67@example.com",
+        "phone": "0515268428"
+      },
+      {
+        "firstName": "منيرة",
+        "lastName": "الدوسري",
+        "fullName": "منيرة الدوسري",
+        "gender": "female",
+        "email": "munira.aldosari50@example.com",
+        "phone": "0566048050"
+      },
+      {
+        "firstName": "عبدالله",
+        "lastName": "الدوسري",
+        "fullName": "عبدالله الدوسري",
+        "gender": "male",
+        "email": "abdullah.aldosari78@example.com",
+        "phone": "0550184834"
+      }
+    ],
+    "products": [
+      {
+        "name": "كرسي مكتب مريح",
+        "category": "المنزل والمطبخ",
+        "price": 1330,
+        "oldPrice": null,
+        "currency": "SAR",
+        "rating": 3.7,
+        "stock": 105,
+        "sku": "SKU-3459"
+      },
+      {
+        "name": "طقم مفارش قطن",
+        "category": "المنزل والمطبخ",
+        "price": 362,
+        "oldPrice": 540,
+        "currency": "SAR",
+        "rating": 4.6,
+        "stock": 61,
+        "sku": "SKU-2775"
+      },
+      {
+        "name": "غلاية كهربائية",
+        "category": "المنزل والمطبخ",
+        "price": 278,
+        "oldPrice": 377,
+        "currency": "SAR",
+        "rating": 4.8,
+        "stock": 10,
+        "sku": "SKU-6330"
+      }
+    ],
+    "phones": [
+      "0564861526",
+      "0584287315",
+      "0566048050"
+    ],
+    "addresses": [
+      {
+        "city": "مكة المكرمة",
+        "district": "الشوقية",
+        "street": "شارع البحر",
+        "building": 670,
+        "postalCode": "15268",
+        "full": "مكة المكرمة, الشوقية, شارع البحر, مبنى 670"
+      },
+      {
+        "city": "الدمام",
+        "district": "الشاطئ",
+        "street": "شارع البحر",
+        "building": 745,
+        "postalCode": "31566",
+        "full": "الدمام, الشاطئ, شارع البحر, مبنى 745"
+      }
+    ],
+    "orders": [
+      {
+        "orderNumber": "ORD-64099",
+        "customer": "علي العنزي",
+        "items": 2,
+        "total": 1026,
+        "status": "تم الشحن",
+        "paymentMethod": "بطاقة ائتمانية"
+      },
+      {
+        "orderNumber": "ORD-64955",
+        "customer": "سعد البقمي",
+        "items": 1,
+        "total": 4222,
+        "status": "تم الشحن",
+        "paymentMethod": "الدفع عند الاستلام"
+      }
+    ],
+    "ibans": [
+      "SA5380648615268428731566",
+      "SA6380048050201750184834"
+    ],
+    "vatNumbers": [
+      "364861526842873",
+      "331566048050203"
+    ],
+    "nationalIds": [
+      "2486152685",
+      "1287315665"
+    ],
+    "reviews": [
+      {
+        "author": "حصة الدوسري",
+        "rating": 4,
+        "text": "المنتج مطابق للوصف تماماً وسعره مناسب"
+      },
+      {
+        "author": "عبير العتيبي",
+        "rating": 1,
+        "text": "تأخر التوصيل كثيراً عن الموعد"
+      }
+    ],
+    "companies": [
+      {
+        "name": "شركة التميز للاستثمار",
+        "commercialRegistration": "8615268428"
+      },
+      {
+        "name": "شركة البناء للتقنية",
+        "commercialRegistration": "1566048050"
+      }
+    ],
+    "stores": [
+      {
+        "name": "الأفق شوب",
+        "city": "الخبر",
+        "rating": 4.5
+      },
+      {
+        "name": "الأصالة بازار",
+        "city": "جدة",
+        "rating": 4.4
+      }
+    ],
+    "hijriDates": [
+      {
+        "gregorian": "2025-06-24",
+        "hijri": {
+          "year": 1446,
+          "month": 12,
+          "day": 27
+        },
+        "formatted": "27 ذو الحجة 1446 هـ"
+      },
+      {
+        "gregorian": "2026-03-15",
+        "hijri": {
+          "year": 1447,
+          "month": 9,
+          "day": 26
+        },
+        "formatted": "26 رمضان 1447 هـ"
+      }
+    ]
+  },
+  "seed7EG": {
+    "persons": [
+      {
+        "firstName": "محمد",
+        "lastName": "الهواري",
+        "fullName": "محمد الهواري",
+        "gender": "male",
+        "email": "mohamed.elhossary70@example.com",
+        "phone": "01244257217"
+      },
+      {
+        "firstName": "آية",
+        "lastName": "النجار",
+        "fullName": "آية النجار",
+        "gender": "female",
+        "email": "aya.elnaggar30@example.com",
+        "phone": "01229281112"
+      },
+      {
+        "firstName": "مروة",
+        "lastName": "حسن",
+        "fullName": "مروة حسن",
+        "gender": "female",
+        "email": "marwa.hassan91@example.com",
+        "phone": "01266969801"
+      }
+    ],
+    "products": [
+      {
+        "name": "سماعات لاسلكية بعزل ضوضاء",
+        "category": "إلكترونيات",
+        "price": 882,
+        "oldPrice": null,
+        "currency": "EGP",
+        "rating": 4.3,
+        "stock": 81,
+        "sku": "SKU-5196"
+      },
+      {
+        "name": "ساعة يد كلاسيكية",
+        "category": "أزياء",
+        "price": 1540,
+        "oldPrice": 1579,
+        "currency": "EGP",
+        "rating": 4.7,
+        "stock": 104,
+        "sku": "SKU-2774"
+      },
+      {
+        "name": "تمر سكري فاخر كيلو",
+        "category": "أغذية ومشروبات",
+        "price": 117,
+        "oldPrice": 313,
+        "currency": "EGP",
+        "rating": 3.8,
+        "stock": 176,
+        "sku": "SKU-2717"
+      }
+    ],
+    "phones": [
+      "01009654425",
+      "01221751325",
+      "01192811125"
+    ],
+    "ibans": [
+      "EG910019009654425721751325292",
+      "EG700019811125709566969801340"
+    ],
+    "nationalIds": [
+      "26212202244257",
+      "26610151232529",
+      "29503051125709"
+    ],
+    "orders": [
+      {
+        "orderNumber": "ORD-11053",
+        "customer": "شريف الشرقاوي",
+        "items": 1,
+        "total": 1871,
+        "status": "قيد التجهيز",
+        "paymentMethod": "إنستاباي"
+      },
+      {
+        "orderNumber": "ORD-36669",
+        "customer": "سارة زكي",
+        "items": 4,
+        "total": 4832,
+        "status": "تم التوصيل",
+        "paymentMethod": "الدفع عند الاستلام"
+      }
+    ],
+    "addresses": [
+      {
+        "city": "القاهرة",
+        "district": "مدينة نصر",
+        "street": "شارع النصر",
+        "building": 699,
+        "postalCode": "54425",
+        "full": "القاهرة, مدينة نصر, شارع النصر, مبنى 699"
+      },
+      {
+        "city": "المنصورة",
+        "district": "توريل",
+        "street": "شارع الأمير سلطان",
+        "building": 764,
+        "postalCode": "51325",
+        "full": "المنصورة, توريل, شارع الأمير سلطان, مبنى 764"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "إسراء فؤاد",
+        "rating": 1,
+        "text": "وصلني منتج مختلف عن الصورة"
+      },
+      {
+        "author": "هبة الهواري",
+        "rating": 2,
+        "text": "الجودة أقل مما توقعت"
+      }
+    ]
+  }
+}

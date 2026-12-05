@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roeia-fake-arabic"
+version = "1.0.0"
+description = "Seeded, deterministic fake Arabic commerce data for Saudi & Egyptian apps: people, products, orders, addresses, reviews, companies, valid-format phones/IBANs/VAT/national IDs and Hijri dates, with JSON/CSV/SQL exporters. Zero dependencies, identical output across JS, PHP and Python."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Roeia", email = "info@roeia.com" }]
+keywords = ["arabic", "fake-data", "faker", "seeded", "saudi-arabia", "egypt", "commerce", "testing", "hijri", "iban"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://roeia.com"
+Repository = "https://github.com/roieaapps-collab/roeia-fake-arabic"
+
+[tool.setuptools.packages.find]
+where = ["src"]
