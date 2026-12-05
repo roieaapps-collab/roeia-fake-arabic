@@ -1,5 +1,5 @@
 // Roeia Fake Arabic Data — demo playground logic
-import { createGenerator, toJSON, toCSV, toSQL } from '../packages/js/src/index.js';
+import { createGenerator, toJSON, toCSV, toSQL } from './lib/index.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
