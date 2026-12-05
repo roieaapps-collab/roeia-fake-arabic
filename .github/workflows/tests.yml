@@ -1,0 +1,46 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  js:
+    name: JavaScript / TypeScript (Node)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build CJS bundle
+        working-directory: packages/js
+        run: npm run build
+      - name: Run JS tests (shared vectors)
+        working-directory: packages/js
+        run: node --test "../../test/js/*.test.js"
+
+  php:
+    name: PHP
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, xml, curl, zip
+      - name: Run PHP tests (shared vectors)
+        run: php test/php/run.php
+
+  python:
+    name: Python
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run Python tests (shared vectors)
+        working-directory: python
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
